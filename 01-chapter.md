@@ -64,6 +64,14 @@ Písmená n) až q) predstavujú novšie doplnenia definičného aparátu, refle
 
 Postupné rozširovanie definičného katalógu v § 2 ods. 4 dobre ilustruje, ako sa zákon o ochrane nefajčiarov v priebehu dvoch desaťročí prispôsoboval technologickému vývoju na trhu s nikotínovými výrobkami – od klasických cigariet cez elektronické cigarety až po nikotínové vrecúška – a to bez toho, aby sa menila základná koncepcia a systematika zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/6/2015](https://www.nsud.sk/data/att/318/610169.18ab16.pdf) — 4. 11. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-6-2015.md)
+  > „Najvyšší súd konštatuje, že spornou a zároveň kľúčovou otázkou v danej veci je posúdenie, či možno vodnú fajku zatriediť pod § 2 ods. 4 písm. k/ zákona č. 377/2004 Z. z., t. j. pod výrobky určené na fajčenie, neobsahujúce tabak.“
+  >
+  > „K pojmu fajčenie najvyšší súd uvádza, že tento pojem nemá legálnu definíciu, t. j. pojem fajčenie nie je definovaný v žiadnom právnom predpise, smernici, vyhláške, či inom legislatívnom právnom akte. V takomto prípade je nutné tento pojem vykladať vychádzajúc i z jazykového výkladu, ako aj zo všeobecného významu tohto pojmu a činnosti, ktorú vyjadruje.“
+  *Poznámka:* Rozhodnutie cituje § 2 ods. 4 písm. k/ v znení účinnom v rozhodnom období; definícia výrobkov určených na fajčenie, ktoré neobsahujú tabak, je v aktuálnom znení v § 2 ods. 4 písm. j).
+
 ### § 6
 
 **Doslovné znenie:**
@@ -89,6 +97,12 @@ Odsek 2 upravuje osobitný režim pre predaj na diaľku (definovaný v § 2 ods.
 Odseky 3 a 4 zakotvujú vekovú hranicu 18 rokov ako absolútnu podmienku predaja. Odsek 3 formuluje samotný zákaz predaja osobám mladším ako 18 rokov, odsek 4 z neho odvodzuje aktívnu povinnosť predávajúceho odoprieť predaj, ak je zjavné alebo zistené, že kupujúci túto vekovú hranicu nedosahuje. Tieto dva odseky treba vykladať spoločne – zákon nekladie na predávajúceho povinnosť aktívne si vždy vypytovať doklad totožnosti, ale ak vek kupujúceho vzbudzuje pochybnosti, predávajúci je povinný predaj odoprieť, inak sa vystavuje riziku správneho postihu (§ 10 ods. 1) a v prípade umožnenia užívania týchto výrobkov osobe mladšej ako 18 rokov aj postihu za priestupok (§ 11 ods. 1 písm. c)).
 
 Odsek 5 zakazuje predaj z automatov úplne, bez výnimky. Ide o logický dôsledok nemožnosti overiť vek kupujúceho pri predaji prostredníctvom predajného automatu – na rozdiel od predaja na diaľku podľa odseku 2, kde zákon pripúšťa technické riešenie overenia veku, pri klasických predajných automatoch takéto riešenie zákonodarca nepovažuje za dostatočne spoľahlivé, a preto tento distribučný kanál úplne vylučuje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/6/2019](https://www.nsud.sk/data/att/91f/639059.28ffa6.pdf) — 21. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-6-2019.md)
+  > „Kasačný súd konštatuje, že kontrolou vykonanou v súlade s § 5 ods. 3 zákona č. 128/2002 Z.z. bolo jednoznačne sťažovateľovi preukázané porušenie zákazu vyplývajúceho z § 6 ods. 2 zákona č. 377/2004 Z.z. Vo vykonanom kontrolnom nákupe nebolo predávajúcim, resp. obsluhujúcim požadované overenie veku maloletého, ktorý žiadal o predaj tabakového výrobku, ktorý mu nebol odopretý a bol mu odpredaný.“
+  *Poznámka:* Rozhodnutie cituje § 6 ods. 2 v znení účinnom v rozhodnom období (zákaz predaja osobám mladším ako 18 rokov); v aktuálnom znení ide o § 6 ods. 3, kým § 6 ods. 2 dnes upravuje predaj na diaľku.
 
 ### § 7
 
@@ -134,6 +148,13 @@ Odsek 2 upravuje zákaz fajčenia na pracoviskách odkazom na osobitný predpis 
 Odsek 3 priznáva obciam právomoc rozšíriť zákaz fajčenia formou všeobecne záväzného nariadenia aj na ďalšie verejne prístupné miesta, ktoré zákon výslovne nevymenúva (typicky ide o detské ihriská mimo vzdelávacích zariadení, parky, verejné priestranstvá v blízkosti škôl a podobne). Ide o prejav princípu subsidiarity, ktorý umožňuje obciam reagovať na miestne špecifiká a potreby ochrany verejného zdravia nad rámec štátom stanoveného minimálneho štandardu; obec však týmto nariadením nemôže zákaz zmierniť alebo zúžiť rozsah zákazov stanovených priamo zákonom, môže ho len rozšíriť.
 
 Odsek 4 stanovuje absolútny zákaz fajčenia a užívania nikotínových a tabakových výrobkov pre osoby mladšie ako 18 rokov, a to bez ohľadu na miesto, kde k tomu dochádza – ide teda o zákaz smerujúci priamo voči mladistvému bez väzby na konkrétny priestor, na rozdiel od odseku 1, ktorý zakazuje fajčenie v konkrétnych priestoroch bez ohľadu na vek fajčiara. Tento zákaz sa vzťahuje nielen na klasické fajčenie tabakových výrobkov, ale aj na užívanie bezdymových tabakových výrobkov, nikotínových vrecúšok bez obsahu tabaku a elektronických cigariet, čím zákonodarca reflektuje skutočnosť, že aj tieto alternatívne výrobky spôsobujú závislosť od nikotínu a poškodzujú zdravie mladého organizmu. Porušenie tohto zákazu je sankcionované ako priestupok podľa § 11 ods. 1 písm. e), pričom sa prejednáva so zákonným zástupcom mladistvej osoby (§ 11 ods. 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Asan/28/2018](https://obcan.justice.sk/content/public/item/953f9c38-0d3c-42b4-86f4-e9eddfdf86bf) — 22. 10. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Asan-28-2018.md)
+  > „Ani s opatrením realizovaným sťažovateľom v podobe zabezpečenia odsávacieho zariadenia nie je možné hovoriť o stavebnom oddelení týchto priestorov, pretože sa tam nachádza veľký voľný priestor (nad sklenenou priečkou o výške 1,2 m), ktorý nie je stavebne oddelený od časti pre nefajčiarov.“
+  >
+  > „Ak priestor nie je stavebne oddelený tak, aby neprenikali škodlivé látky z tabakových výrobkov, ide o porušenie zákona.“
 
 ### § 8
 
@@ -213,6 +234,17 @@ Odsek 8 určuje, že výnosy z pokút uložených všetkými troma orgánmi (Slo
 
 Odsek 9 zakotvuje subsidiárnu pôsobnosť všeobecných predpisov o správnom konaní (správny poriadok) na konanie o uložení pokuty podľa § 10, pokiaľ tento zákon neustanovuje inak – ide o štandardnú legislatívnu techniku, ktorá zabezpečuje, že procesné otázky neupravené osobitne v tomto zákone (napríklad doručovanie, opravné prostriedky, náležitosti rozhodnutia) sa riadia všeobecným procesným predpisom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/6/2019](https://www.nsud.sk/data/att/91f/639059.28ffa6.pdf) — 21. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-6-2019.md)
+  > „K námietke sťažovateľa týkajúcej sa určenia výšky pokuty kasačný súd uvádza, že podľa § 10 ods. 7 zákona č. 377/2004 Z.z. s prihliadnutím na závažnosť porušenia povinnosti, čas trvania a na vzniknuté alebo hroziace škodlivé následky na zdravie účastník konania porušil § 6 ods. 2 uvedeného zákona, keď odpredal tabakový výrobok osobe maloletej vo veku 13 rokov, napriek zákazu predaja tabakových výrobkov osobám mladším ako 18 rokov.“
+  >
+  > „Následkom protiprávneho konania bolo porušenie práva spotrebiteľa chráneného dotknutým zákonným ustanovením. Došlo k možnému ohrozeniu zdravia mladistvého umožnením požívania tabakových výrobkov, ktorých škodlivosť pre zdravie je všeobecne známa.“
+  *Poznámka:* Odkaz na § 6 ods. 2 (zákaz predaja osobám mladším ako 18 rokov) zodpovedá zneniu v rozhodnom období; v aktuálnom znení ide o § 6 ods. 3.
+- *NS SR* [4Asan/5/2017](https://obcan.justice.sk/content/public/item/59f2d7cc-b5b4-4289-a324-77f2a73a7a9c) — 12. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-5-2017.md)
+  > „Pokiaľ ide o uloženú sankciu, kasačný súd ju považuje za dôvodnú, avšak zvážil jej výšku v súvislosti so zisteniami vyplývajúcimi z inšpekčného záznamu … zmenil rozhodnutie žalovaného tak, že znížil uloženú pokutu, keďže uloženie sankcie na dolnej hranici zákonom stanoveného rozpätia v sume 331,- € považuje za primerané okolnostiam prípadu a súčasne zodpovedajúce aj požiadavke generálnej prevencie. Pri stanovení výšky pokuty podľa § 10 ods. 2 zákona č. 377/2004 Z. z. zohľadnil skutočnosť, že na splnenie výchovného a motivačného účelu zákona, t.j. dosiahnutie nápravy postačuje aj nižšia suma“
+  *Poznámka:* Rozhodnutie cituje § 10 ods. 2 v znení účinnom v rozhodnom období; pokuta Slovenskej obchodnej inšpekcie za porušenie § 6 je v aktuálnom znení upravená v § 10 ods. 1.
+
 ### § 11
 
 **Doslovné znenie:**
@@ -246,6 +278,14 @@ Odsek 6 určuje príslušnosť na prejednanie priestupku podľa písmena d) (por
 Odsek 7 zakotvuje subsidiárnu pôsobnosť všeobecných predpisov o priestupkoch (zákon o priestupkoch), obdobne ako odsek 9 v § 10 pre správne delikty.
 
 Odsek 8 upravuje rozpočtové určenie výnosov z pokút za priestupky – tie sú príjmom štátneho rozpočtu, s výnimkou pokút uložených obcou, ktoré sú príjmom obce. Táto úprava motivuje obce k aktívnemu výkonu ich kontrolnej a sankčnej pôsobnosti podľa odseku 4, pretože výnos z uložených pokút zostáva v obecnom rozpočte.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžo/22/2016](https://obcan.justice.sk/content/public/item/5154ffb4-ba15-4d31-a47b-ad982edc7e99) — 31. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-22-2016.md)
+  > „V danom prípade žalobca porušil ust. § 6 ods. 2 a 3 zákona č. 377/2004 Z. z. a zákonodarca zaradil predmetné ustanovenie medzi správne delikty (§ 10 ods. 2 zákona č. 377/2004 Z. z.) a nie pod inštitút priestupkov uvedených v ust. § 11 zákona č. 377/2004 Z. z.. Z uvedeného vyplýva, že správny orgán sa má riadiť správnym poriadkom, a teda nariadiť ústne pojednávanie len v prípade, ak tak ustanovuje osobitný predpis alebo v prípade, ak to vyžaduje povaha veci.“
+  >
+  > „Najvyšší súd zdôrazňuje, že v konaní o správnych deliktoch sa v plnom rozsahu uplatňuje zásada písomnosti konania.“
+  *Poznámka:* Odkazy zodpovedajú číslovaniu v rozhodnom období: § 6 ods. 2 a 3 je v aktuálnom znení § 6 ods. 3 a 4, § 10 ods. 2 je v aktuálnom znení § 10 ods. 1.
 
 ### § 12
 
