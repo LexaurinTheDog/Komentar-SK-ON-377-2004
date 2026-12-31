@@ -7,7 +7,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 5 rozhodnutí, 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
 | NS SR | [10Asan/28/2018](NS-SR-10Asan-28-2018.md) | 22. 10. 2019 | rozsudok | § 7 | [NS-SR-10Asan-28-2018.md](NS-SR-10Asan-28-2018.md) |
-| NS SR | [2Sžo/22/2016](NS-SR-2Sžo-22-2016.md) | 31. 1. 2018 | rozsudok | § 11 | [NS-SR-2Sžo-22-2016.md](NS-SR-2Sžo-22-2016.md) |
+| NS SR | [2Sžo/22/2016](NS-SR-2Sžo-22-2016.md) | 31. 1. 2018 | uznesenie | § 11 | [NS-SR-2Sžo-22-2016.md](NS-SR-2Sžo-22-2016.md) |
 | NS SR | [4Asan/5/2017](NS-SR-4Asan-5-2017.md) | 12. 9. 2017 | rozsudok | § 10 | [NS-SR-4Asan-5-2017.md](NS-SR-4Asan-5-2017.md) |
 | NS SR | [4Sžo/6/2015](NS-SR-4Sžo-6-2015.md) | 4. 11. 2015 | rozsudok | § 2 | [NS-SR-4Sžo-6-2015.md](NS-SR-4Sžo-6-2015.md) |
 | NS SR | [6Asan/6/2019](NS-SR-6Asan-6-2019.md) | 21. 4. 2020 | rozsudok | § 10; § 6 | [NS-SR-6Asan-6-2019.md](NS-SR-6Asan-6-2019.md) |
