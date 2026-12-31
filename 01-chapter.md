@@ -281,7 +281,7 @@ Odsek 8 upravuje rozpočtové určenie výnosov z pokút za priestupky – tie s
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Sžo/22/2016](https://obcan.justice.sk/content/public/item/5154ffb4-ba15-4d31-a47b-ad982edc7e99) — 31. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-22-2016.md)
+- *NS SR* [2Sžo/22/2016](https://obcan.justice.sk/content/public/item/5154ffb4-ba15-4d31-a47b-ad982edc7e99) — 31. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Sžo-22-2016.md)
   > „V danom prípade žalobca porušil ust. § 6 ods. 2 a 3 zákona č. 377/2004 Z. z. a zákonodarca zaradil predmetné ustanovenie medzi správne delikty (§ 10 ods. 2 zákona č. 377/2004 Z. z.) a nie pod inštitút priestupkov uvedených v ust. § 11 zákona č. 377/2004 Z. z.. Z uvedeného vyplýva, že správny orgán sa má riadiť správnym poriadkom, a teda nariadiť ústne pojednávanie len v prípade, ak tak ustanovuje osobitný predpis alebo v prípade, ak to vyžaduje povaha veci.“
   >
   > „Najvyšší súd zdôrazňuje, že v konaní o správnych deliktoch sa v plnom rozsahu uplatňuje zásada písomnosti konania.“
